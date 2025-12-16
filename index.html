@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+  <title>Responsive Design 1 Haziel Josue Solano</title>
+</head>
+<body>
+  
+ <div class="container">
+        <header>
+            <h1>🎨 Responsive Design Demo</h1>
+            <p class="subtitle">Diseño Mobile First con Media Queries</p>
+        </header>
+
+        <div class="breakpoint-indicator">
+            <span class="mobile-text">Móvil (< 768px)</span>
+            <span class="tablet-text">Tablet (768px - 991px)</span>
+            <span class="desktop-text">Desktop (992px - 1199px)</span>
+            <span class="desktop-xl-text">Desktop XL (≥ 1200px)</span>
+        </div>
+
+        <div class="info-box">
+            <h2>💡Estrategia Mobile First</h2>
+            <p>Este diseño comienza con estilos para dispositivos móviles y luego añade complejidad para pantallas más grandes. El color de fondo y la disposición de los elementos cambian según el tamaño de pantalla.</p>
+        </div>
+
+        <div class="cards-grid">
+            <div class="card">
+                <h3>Móvil</h3>
+                <p>Fondo morado. Las tarjetas se apilan en 1 columna para mejor legibilidad en pantallas pequeñas.</p>
+            </div>
+            <div class="card">
+                <h3>Tablet</h3>
+                <p>Fondo rosa. A partir de 768px, las tarjetas se organizan en 2 columnas para aprovechar mejor el espacio.</p>
+            </div>
+            <div class="card">
+                <h3>Desktop</h3>
+                <p>Fondo azul. Desde 992px, tenemos 3 columnas. El diseño se expande para pantallas medianas.</p>
+            </div>
+            <div class="card">
+                <h3> Desktop XL</h3>
+                <p>Fondo verde. A partir de 1200px, las tarjetas se distribuyen en 4 columnas con más espaciado.</p>
+            </div>
+        </div>
+
+        <h2 style="margin-bottom: 20px; text-align: center;">✨ Características Responsive</h2>
+        <div class="features">
+            <div class="feature-item">
+                <div class="feature-icon">🎯</div>
+                <div>
+                    <strong>Mobile First</strong>
+                    <p style="font-size: 0.9rem; margin-top: 5px;">Base optimizada para móviles</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">📐</div>
+                <div>
+                    <strong>Breakpoints</strong>
+                    <p style="font-size: 0.9rem; margin-top: 5px;">768px, 992px, 1200px</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"></div>
+                <div>
+                    <strong>Colores Dinámicos</strong>
+                    <p style="font-size: 0.9rem; margin-top: 5px;">Fondo cambia por breakpoint</p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Redimensiona la ventana del navegador para ver los cambios responsive </p>
+        </footer>
+
+
+</body>
+</html>
